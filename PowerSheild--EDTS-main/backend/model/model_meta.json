@@ -1,0 +1,67 @@
+{
+  "model": "RandomForestClassifier",
+  "version": "2.4",
+  "features": [
+    "usage_kwh",
+    "monthly_avg_kwh",
+    "usage_variance",
+    "night_usage_ratio",
+    "meter_reading_gap",
+    "payment_delay_days",
+    "complaint_count",
+    "phase",
+    "usage_to_avg_ratio",
+    "anomaly_score",
+    "high_night_flag",
+    "large_gap_flag",
+    "payment_risk"
+  ],
+  "metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": 1.0,
+    "confusion_matrix": [
+      [
+        803,
+        0,
+        0
+      ],
+      [
+        0,
+        119,
+        0
+      ],
+      [
+        0,
+        0,
+        78
+      ]
+    ]
+  },
+  "feature_importance": {
+    "meter_reading_gap": 0.21746831790211085,
+    "payment_delay_days": 0.20570835692730707,
+    "payment_risk": 0.20120057069822472,
+    "usage_variance": 0.13815740083223058,
+    "night_usage_ratio": 0.07969943534678044,
+    "usage_kwh": 0.045946362289797205,
+    "large_gap_flag": 0.035389482907697244,
+    "complaint_count": 0.03004652815486642,
+    "high_night_flag": 0.025630356117533105,
+    "usage_to_avg_ratio": 0.019910326497442454,
+    "anomaly_score": 0.0007492946608680256,
+    "monthly_avg_kwh": 9.356766514043216e-05,
+    "phase": 1.5587047868107097e-15
+  },
+  "thresholds": {
+    "theft": 0.75,
+    "suspicious": 0.4
+  },
+  "classes": {
+    "0": "Normal",
+    "1": "Suspicious",
+    "2": "Theft"
+  }
+}
